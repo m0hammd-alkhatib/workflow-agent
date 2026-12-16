@@ -1,0 +1,77 @@
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Environment variables and secrets (NEVER commit real secrets)
+.env
+.env.*
+!.env.example
+.envrc
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Streamlit secrets (config.toml is safe to commit, secrets.toml is not)
+.streamlit/secrets.toml
+.streamlit/secrets.*.toml
+.streamlit/credentials.toml
+secrets.local.toml
+secrets.local.json
+secrets.json
+credentials.json
+
+# SQLite databases (local runtime data)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.db.backup
+*.sqlite.backup
+*.sqlite3.backup
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Temp and OS files
+*.tmp
+*.bak
+*.log
+*.dmp
+.pytest_cache/
+.coverage
+htmlcov/
+test-results/
+local-backups/
+private-archives/
+private-screenshots/
+*.private.zip
+*.private.7z
