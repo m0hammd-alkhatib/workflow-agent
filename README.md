@@ -13,6 +13,10 @@
 
 Manage notes, schedules, and contacts from one workspace. Ask questions about documents, draft email, and review the exact changes before applying them.
 
+![Workflow Agent dashboard with the chat composer, quick prompts, today's schedule, and recent notes](docs/images/dashboard.png)
+
+*Dark Mode dashboard with a fictional schedule and sample notes.*
+
 [Official v1.0.0 release](https://github.com/m0hammd-alkhatib/workflow-agent/releases/tag/v1.0.0) · [Quick Start](#quick-start) · [Architecture](#architecture) · [Security and Privacy](#security-and-privacy)
 
 ## Overview
@@ -30,22 +34,54 @@ Workflow Agent is designed for independent professionals and small-office admini
 
 ## Screenshots and Demo
 
-The walkthrough below uses synthetic data.
+These screenshots capture the actual Workflow Agent interface in an isolated, single-user local session. All records and documents shown are synthetic. Model responses and operation proposals were scripted for the demo. After explicit approval, the application wrote to the demo database and produced execution receipts through its normal execution paths. Email delivery ran in simulation mode. The screenshots do not verify live model inference or SMTP delivery.
 
-| View | Demo workflow |
-|---|---|
-| Chat | Ask to list sample events in Arabic or English. |
-| Notes and Events | Create a “Demo handover” note and a “Fixture review” event, then find both in the dashboard. |
-| Document summary | Attach a fictional project brief in Markdown. Compare a full extracted-text summary with a summary of an explicit excerpt. |
-| Approval and receipt | Ask to move “Fixture review” to `14:30`. Review the proposed fields, approve once, and check the receipt. |
-| Email review | Prepare a sample draft and review its recipient, body, and attachment before confirmation. Blank SMTP settings enable simulation. |
+### Document Summary
 
-<!--
-When approved screenshots are available, place them under docs/images/ with descriptive, lowercase names.
-Suggested files are chat-workspace.png, records-workspace.png, document-summary.png,
-operation-approval.png, and email-review.png. Capture only synthetic data.
-Add the demonstration video link here once the video is published.
--->
+![DOCX summary with extracted-text coverage, key findings, and paragraph citations in the chat workspace](docs/images/document-summary.png)
+
+*Simulated summary of a fictional DOCX report, with paragraph citations and coverage of all extracted text.*
+
+### Approval-Based Workflows
+
+The simulated proposal moves the **Project Progress Review** from **13:00** to **14:30**. The event stays at **13:00** until the user explicitly approves the change.
+
+![Event update proposal awaiting approval, with 14:30 in the proposal and 13:00 still visible in the schedule](docs/images/action-approval.png)
+
+*Before approval, the scripted proposal shows the exact field under review.*
+
+![Confirmed event update receipt and the revised 14:30 time in the schedule](docs/images/execution-receipt.png)
+
+*After approval, the application saves 14:30 to the demo database and records the change in an execution receipt.*
+
+<details>
+<summary>Additional screenshots</summary>
+
+![English chat response listing three upcoming fictional appointments with dates and times](docs/images/ai-chat.png)
+
+*English chat with scripted model replies and synthetic calendar data.*
+
+![Notes workspace with six fictional notes and search, sort, add, and record controls](docs/images/notes.png)
+
+*Search, sort, and manage notes from a dedicated workspace.*
+
+![Events workspace with the Upcoming filter selected and today's appointments in the side panel](docs/images/events.png)
+
+*Review upcoming events alongside today's appointments.*
+
+![Email review dialog with the fictional recipient, subject, message, and confirmation controls](docs/images/email-draft.png)
+
+*Review a simulated email draft addressed to a reserved example.com mailbox. SMTP delivery was simulated.*
+
+![Workflow Agent in Light Mode with the welcome screen, schedule, and recent notes](docs/images/dashboard-light.png)
+
+*The dashboard in Light Mode, showing the same fictional schedule and notes.*
+
+![Right-to-left Arabic conversation with a list of upcoming fictional events](docs/images/arabic-chat.png)
+
+*Arabic chat with right-to-left text and scripted model replies.*
+
+</details>
 
 ## Quick Start
 
